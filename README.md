@@ -144,10 +144,15 @@ My top model changed four times:
 
 I switched to each new model within about a month of its release. After Gemini 4 Argon launched in mid-October 2026, it overtook Claude Sonnet 4.5 within a month, at about 92% of November's spend. It's also cheaper per request (about 7 cents vs. about 10 for Sonnet). It's the first time I moved away from Claude.
 
-The one exception is July 2026. July also had my lowest cost per request, at about 3 cents.
+The one exception is July 2026, when Grok 4.5 led with only $10 of about $36. July also had my lowest cost per request, at about 3 cents.
+
+## 4. Which model did I spend the most on each month?
 
 <details>
-<summary>Which model did I spend the most on each month?</summary>
+
+Four models took turns as my main one, with a one-month detour to Grok 4.5 in July 2026:
+  
+<summary>Full results (26 months)</summary>
 
 | Month | Top model | Requests | Spend ($) |
 | --- | --- | ---: | ---: |
@@ -179,6 +184,8 @@ The one exception is July 2026. July also had my lowest cost per request, at abo
 | 2026-12 | `google/gemini-4-argon-20261013` | 315 | 36.51 |
 
 </details>
+
+I switched to each later model within about a month of its release.
 
 ---
 
