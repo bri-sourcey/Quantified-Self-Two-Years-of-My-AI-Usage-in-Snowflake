@@ -129,24 +129,24 @@ One caution: October 2025 shows **+2,650%** month over month, but only because S
 
 The full running total and month-over-month results are in the Question 1 table.
 
-## 4. Which model did I use most each month?
+## 4. Which model did I spend the most on each month?
 
 **Query:** [`04_top_model_by_month.sql`](04_top_model_by_month.sql)
 
-My top model changed four times:
+My top model changed five times, counting a one-month detour to Grok 4.5 and back:
 
-| Period | Top model |
+| Period | Top model by spend |
 | --- | --- |
 | Nov 2024 – Feb 2025 | Claude 3.5 Sonnet |
 | Mar 2025 – Aug 2025 | Claude 3.7 Sonnet |
-| Sep 2025 – Oct 2026 | Claude Sonnet 4.5 |
+| Sep 2025 – Jun 2026 | Claude Sonnet 4.5 |
+| Jul 2026 | Grok 4.5 |
+| Aug 2026 – Oct 2026 | Claude Sonnet 4.5 |
 | Nov 2026 – present | Gemini 4 Argon |
 
-I switched to each new model within about a month of its release. After Gemini 4 Argon launched in mid-October 2026, it overtook Claude Sonnet 4.5 within a month, at about 92% of November's spend. It's also cheaper per request (about 7 cents vs. about 10 for Sonnet). It's the first time I moved away from Claude.
+Gemini 4 Argon launched in mid-October 2026 and made up about 92% of November's spend. It's also cheaper per request (about 7 cents vs. about 10 for Claude Sonnet 4.5). It's the first time I've moved away from Claude for more than a month.
 
-The one exception is July 2026, when Grok 4.5 led with only $10 of about $36. July also had my lowest cost per request, at about 3 cents.
-
-## 4. Which model did I spend the most on each month?
+Grok 4.5 led July 2026 with only $10 of about $36. July also had my lowest cost per request, at about 3 cents.
 
 Four models took turns as my main one, with a one-month detour to Grok 4.5 in July 2026:
 
