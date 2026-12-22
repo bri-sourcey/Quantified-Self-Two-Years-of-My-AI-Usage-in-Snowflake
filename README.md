@@ -1,6 +1,6 @@
 # Quantified Self: Two Years of My AI Usage in Snowflake
 
-My SQL experience was mostly SQL Server (T-SQL), and I wanted a fun, real-world way to learn Snowflake quickly. So I made myself the dataset: a quantified-self look at how I use AI, built from two years of my own OpenRouter request logs. So I made myself the dataset: a quantified-self look at how I use AI, mostly for creative writing, brainstorming, and storyboarding built from two years of my own OpenRouter request logs.
+My SQL experience was mostly SQL Server (T-SQL), and I wanted a fun, real-world way to learn Snowflake quickly. So I made myself the dataset: a quantified-self look at how I use AI, mostly for creative writing, brainstorming, and storyboarding built from two years of my own OpenRouter request logs.
 
 | | |
 | --- | --- |
