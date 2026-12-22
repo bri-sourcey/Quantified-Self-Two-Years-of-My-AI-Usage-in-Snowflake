@@ -148,7 +148,6 @@ Gemini 4 Argon launched in mid-October 2026 and made up about 92% of November's 
 
 Grok 4.5 led July 2026 with only $10 of about $36. July also had my lowest cost per request, at about 3 cents.
 
-Four models took turns as my main one, with a one-month detour to Grok 4.5 in July 2026:
 
 <details>
   
