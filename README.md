@@ -148,9 +148,9 @@ The one exception is July 2026, when Grok 4.5 led with only $10 of about $36. Ju
 
 ## 4. Which model did I spend the most on each month?
 
-<details>
-
 Four models took turns as my main one, with a one-month detour to Grok 4.5 in July 2026:
+
+<details>
   
 <summary>Full results (26 months)</summary>
 
@@ -183,9 +183,11 @@ Four models took turns as my main one, with a one-month detour to Grok 4.5 in Ju
 | 2026-11 | `google/gemini-4-argon-20261013` | 1,803 | 110.04 |
 | 2026-12 | `google/gemini-4-argon-20261013` | 315 | 36.51 |
 
+I switched to each later model within about a month of its release.
+
 </details>
 
-I switched to each later model within about a month of its release.
+
 
 ---
 
