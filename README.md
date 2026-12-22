@@ -1,6 +1,6 @@
 # Quantified Self: Two Years of My AI Usage in Snowflake
 
-My SQL experience was mostly SQL Server (T-SQL), and I wanted a fun, real-world way to learn Snowflake quickly. So I made myself the dataset: a quantified-self look at how I use AI, built from two years of my own OpenRouter request logs.
+My SQL experience was mostly SQL Server (T-SQL), and I wanted a fun, real-world way to learn Snowflake quickly. So I made myself the dataset: a quantified-self look at how I use AI, built from two years of my own OpenRouter request logs. So I made myself the dataset: a quantified-self look at how I use AI, mostly for creative writing, brainstorming, and storyboarding built from two years of my own OpenRouter request logs.
 
 | | |
 | --- | --- |
@@ -33,7 +33,7 @@ The final table has **37,671 rows**, matching the full account export.
 
 **Query:** [`02_spend_by_month.sql`](02_spend_by_month.sql)
 
-Across the full two years I averaged about $120 a month. My heaviest month was **May 2026 at $463**, nearly 4× a typical month. Usage almost stopped in August–September 2025 (fewer than 110 requests a month), then built back up. Cost per request roughly doubled over the two years, from about 5 cents to about 11 cents.
+Across the full two years I averaged about $120 a month. My heaviest month was **May 2026 at $463**, nearly 4× a typical month. Usage almost stopped in August–September 2025 (fewer than 110 requests a month), then built back up. Cost per request started around 5–6 cents, peaked at about 11 cents in April–May 2026, and was back to about 6 cents by November.
 
 <details>
 <summary>Full results (26 months)</summary>
@@ -73,7 +73,7 @@ Across the full two years I averaged about $120 a month. My heaviest month was *
 
 **Query:** [`03_weekday_and_hour.sql`](03_weekday_and_hour.sql)
 
-**Weekends are my most active days.** Saturday and Sunday account for 46% of spend, and Sunday alone is 27%. In May 2026, the busiest stretch was Memorial Day weekend.
+**Weekends are my most active days.** Saturday and Sunday account for 46% of spend, and Sunday alone is 27%. In May 2026, the busiest stretch was Memorial Day weekend. 
 
 | Day | Requests | Spend ($) |
 | --- | ---: | ---: |
@@ -144,10 +144,10 @@ My top model changed four times:
 
 I switched to each new model within about a month of its release. After Gemini 4 Argon launched in mid-October 2026, it overtook Claude Sonnet 4.5 within a month, at about 92% of November's spend. It's also cheaper per request (about 7 cents vs. about 10 for Sonnet). It's the first time I moved away from Claude.
 
-The one exception is July 2026, when Grok 4.5 led with only $10. That's also why July had the lowest cost per request.
+The one exception is July 2026, The one exception is July 2026, when Grok 4.5 led with only $10 of about $36. July also had my lowest cost per request, at about 3 cents.
 
 <details>
-<summary>Full results (26 months)</summary>
+<summary>Which model did I spend the most on each month?</summary>
 
 | Month | Top model | Requests | Spend ($) |
 | --- | --- | ---: | ---: |
