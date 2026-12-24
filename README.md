@@ -1,12 +1,17 @@
 # Quantified Self: Two Years of My AI Usage in Snowflake
 
-My SQL experience was mostly SQL Server (T-SQL), and I wanted a fun, real-world way to learn Snowflake quickly. So I made myself the dataset: a quantified-self look at how I use AI, mostly for creative writing, brainstorming, and storyboarding built from two years of my own OpenRouter request logs.
+My SQL experience was mostly SQL Server (T-SQL), and I wanted a fun, real-world way to learn Snowflake quickly. So I made myself the dataset: a quantified-self look at how I use AI, mostly for creative writing, brainstorming, storyboarding, and fleshing out ideas like this one. 
+
+Lovingly built from two years of my own OpenRouter request logs.
+**[View the interactive Tableau dashboard](https://public.tableau.com/app/profile/brianna.savoy/viz/TwoYearsofMyAIUsage/Dashboard)**: I spend the most on AI on evenings and weekends.
+
+[![Dashboard showing AI spend by hour, weekday, month and top model](dashboard.png)](https://public.tableau.com/app/profile/brianna.savoy/viz/TwoYearsofMyAIUsage/Dashboard)
 
 | | |
 | --- | --- |
 | **Data** | My OpenRouter request logs, November 2024 – December 2026 |
 | **Size** | 37,671 requests across 6 exports |
-| **Tool** | Snowflake (Snowsight), all analysis in SQL |
+| **Tools** | Snowflake (Snowsight) for all analysis in SQL, Tableau Public for the dashboard |
 | **Raw data** | Not included. It contains personal information. |
 
 ## Repository
@@ -33,7 +38,7 @@ The final table has **37,671 rows**, matching the full account export.
 
 **Query:** [`02_spend_by_month.sql`](02_spend_by_month.sql)
 
-Across the full two years I averaged about $120 a month. My heaviest month was **May 2026 at $463**, nearly 4× a typical month. Usage almost stopped in August–September 2025 (fewer than 110 requests a month), then built back up. Cost per request started around 5–6 cents, peaked at about 11 cents in April–May 2026, and was back to about 6 cents by November.
+Across the full two years I averaged about $120 a month. My heaviest month was **May 2026 at $463**, nearly 4× an average month. Usage almost stopped in August–September 2025 (fewer than 110 requests a month), then built back up. Cost per request started around 5–6 cents, peaked at about 11 cents in April–May 2026, and was back to about 6 cents by November.
 
 <details>
 <summary>Full results (26 months)</summary>
